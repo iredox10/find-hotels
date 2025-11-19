@@ -1,0 +1,7 @@
+{
+  "name": "StayNear AI",
+  "description": "Intelligent hotel booking assistant using Gemini Grounding with Google Maps and Search.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
